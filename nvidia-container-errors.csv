@@ -1,0 +1,4 @@
+date,node,rig,context
+2026-11-13 18:14 EST,ghelmen-sakpel,x570,"'Unknown error running Nvidia container, please check your configuration' — AppArmor cause, long resolved."
+2026-11-18 12:54-12:59 EST,drewwegh-domster,adam5070,"Surfaced via Sogni error #11 (first error with disNet idle). Led to the Nvidia-error restart watch (adam5070 only)."
+2026-12-01 ~13:51 EST,hedmehg-megsegh,x870,"Crash-loop during the GPU drop-off (disNet.service restart counter ~150 by 13:51 EST). Cleared after the physical power cycle 14:24 EST."
