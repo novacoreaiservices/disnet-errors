@@ -1,0 +1,3 @@
+date,rig,event,recovery,notes
+2026-11-11,x870,Xid 79 "GPU has fallen off the bus",physical power cycle,"First drop-off; recovered by physical power cycle."
+2026-12-01 12:57:23 EST,x870,"Xid 79 + Xid 154 (Node Reboot Required)",physical power cycle 14:24 EST,"Soft reboot 13:53 EST took the host down and it did not come back on its own. Tailscale/SSH stayed up after the drop and died only with the soft reboot. Sogni worker #462 + disNet crash-looping after the drop."
