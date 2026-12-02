@@ -1,3 +1,4 @@
 date,rig,event,recovery,notes
 2026-11-11,x870,Xid 79 "GPU has fallen off the bus",physical power cycle,"First drop-off; recovered by physical power cycle."
 2026-12-01 12:57:23 EST,x870,"Xid 79 + Xid 154 (Node Reboot Required)",physical power cycle 14:24 EST,"Soft reboot 13:53 EST took the host down and it did not come back on its own. Tailscale/SSH stayed up after the drop and died only with the soft reboot. Sogni worker #462 + disNet crash-looping after the drop."
+2026-12-01 16:34:38 EST,x870,"Xid 79 (pid 6771, ComfyUI python)",pending — physical power cycle at BIOS visit,"Third drop-off same day. Went unnoticed ~3h17m: fleet Sogni totals kept rising and the console held a stale WORKING status. Sogni worker #462 crash-looping on its GPU check (RestartCount 58 → 178); disNet Gemma 4 31B session dead with it. GPU-presence watch cron created same evening (5-min nvidia-smi probe + verify, one alert per episode)."
