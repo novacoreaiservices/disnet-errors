@@ -1,0 +1,4 @@
+checked_utc,checked_toronto,node,rig,status,run_id,started_utc,gpu_pct
+2026-12-02 05:12,2026-12-02 00:12,ghelmen-sakpel,x570,WORKING,01a234c0-0476-4b83-9d9b-77d799192c20,2026-12-02 03:15:29,0
+2026-12-02 05:12,2026-12-02 00:12,hedmehg-megsegh,x870,WORKING,01a234b8-5de8-4153-9f66-512c67016bb1,2026-12-02 03:07:07,0
+2026-12-02 05:12,2026-12-02 00:12,drewwegh-domster,adam5070,WORKING,01a23504-e8c3-4c67-a9f5-79325799d8c8,2026-12-02 04:30:43,100
