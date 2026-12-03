@@ -81,3 +81,7 @@ checked_utc,checked_toronto,node,rig,status,run_id,started_utc,gpu_pct,model
 2026-12-03 04:39,2026-12-02 23:39,hedmehg-megsegh,x870,AVAILABLE,01a23857-da15-4ea8-920a-bf9c075b1e7e,2026-12-02 20:00:11,0,none
 2026-12-03 04:39,2026-12-02 23:39,drewwegh-domster,adam5070,WORKING,01a239e5-a3de-4520-82b9-057cb2f3afb4,2026-12-03 03:14:40,100,Pearl miner
 2026-12-03 04:39,2026-12-02 23:39,hekmyewh-deltek,novacore-3090-2,WORKING,01a239cb-c30c-48ad-b933-05bd46727bac,2026-12-03 02:46:24,100,Pearl miner
+2026-12-03 05:39,2026-12-03 00:39,ghelmen-sakpel,x570,WORKING,01a23769-7a72-40ac-98ee-f11509ee9116,2026-12-02 15:39:49,0,Gemma 4 31B
+2026-12-03 05:39,2026-12-03 00:39,hedmehg-megsegh,x870,AVAILABLE,01a23857-da15-4ea8-920a-bf9c075b1e7e,2026-12-02 20:00:11,96,none
+2026-12-03 05:39,2026-12-03 00:39,drewwegh-domster,adam5070,AVAILABLE,01a239e5-a3de-4520-82b9-057cb2f3afb4,2026-12-03 03:14:40,0,none
+2026-12-03 05:39,2026-12-03 00:39,hekmyewh-deltek,novacore-3090-2,WORKING,01a239cb-c30c-48ad-b933-05bd46727bac,2026-12-03 02:46:24,100,Pearl miner
