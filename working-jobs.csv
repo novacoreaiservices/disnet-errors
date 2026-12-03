@@ -153,3 +153,7 @@ checked_utc,checked_toronto,node,rig,status,run_id,started_utc,gpu_pct,model
 2026-12-03 22:39,2026-12-03 17:39,hedmehg-megsegh,x870,WORKING,01a23dab-58bf-4153-a149-488fdaf168f0,2026-12-03 20:49:29,0,Qwen3 30B-A3B Instruct 2507
 2026-12-03 22:39,2026-12-03 17:39,drewwegh-domster,adam5070,AVAILABLE,01a239e5-a3de-4520-82b9-057cb2f3afb4,2026-12-03 03:14:40,0,none
 2026-12-03 22:39,2026-12-03 17:39,hekmyewh-deltek,novacore-3090-2,AVAILABLE,01a23d65-8fe9-4fb8-b456-df9e1d323174,2026-12-03 19:33:15,0,none
+2026-12-03 23:39,2026-12-03 18:39,ghelmen-sakpel,x570,AVAILABLE,01a23da4-15af-41cb-bd7b-35e32829edaf,2026-12-03 20:41:33,3,none
+2026-12-03 23:39,2026-12-03 18:39,hedmehg-megsegh,x870,WORKING,01a23dab-58bf-4153-a149-488fdaf168f0,2026-12-03 20:49:29,81,Qwen3 30B-A3B Instruct 2507
+2026-12-03 23:39,2026-12-03 18:39,drewwegh-domster,adam5070,AVAILABLE,01a23e22-f86a-4329-bfc8-c5c44311e129,2026-12-03 23:00:08,0,none
+2026-12-03 23:39,2026-12-03 18:39,hekmyewh-deltek,novacore-3090-2,AVAILABLE,01a23d65-8fe9-4fb8-b456-df9e1d323174,2026-12-03 19:33:15,0,none
