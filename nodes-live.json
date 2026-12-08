@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-08T16:30:57Z",
-  "generated_at_toronto": "2026-12-08 11:30 EST",
+  "generated_at_utc": "2026-12-08T16:41:01Z",
+  "generated_at_toronto": "2026-12-08 11:41 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 98.8,
-      "power_w": 497.1,
-      "temp_c": 59.5,
-      "vram_used_mib": 27178,
+      "gpu_pct": 0,
+      "power_w": 9.5,
+      "temp_c": 40.8,
+      "vram_used_mib": 4919,
       "vram_total_mib": 32609,
-      "sogni_status": "RUNNING minimax-h3-prism-int8_r2v, job AA5DDD3B\u2026 started 11:27 AM (3 min ago) (Up 14 minutes (healthy))",
+      "sogni_status": "idle between jobs; last minimax-h3-prism-int8_r2v job finished 11:37 AM (3 min ago, took 587.3s) (Up 24 minutes (healthy))",
       "sogni_job": {
-        "state": "running",
+        "state": "idle",
         "model": "minimax-h3-prism-int8_r2v",
-        "started": "11:27 AM",
-        "elapsed": "3 min ago",
-        "finished": null,
-        "duration": null
+        "started": null,
+        "elapsed": null,
+        "finished": "11:37 AM",
+        "duration": "587.3s"
       },
-      "disnet_status": "WORKING",
-      "disnet_model": "Qwen3 30B-A3B Instruct 2507"
+      "disnet_status": "AVAILABLE",
+      "disnet_model": null
     },
     {
       "rig": "x570",
@@ -30,21 +30,21 @@
       "gpu": "RTX 5090",
       "sogni_nft": "463",
       "gpu_pct": 0,
-      "power_w": 13,
+      "power_w": 14,
       "temp_c": 41,
-      "vram_used_mib": 26207,
+      "vram_used_mib": 28889,
       "vram_total_mib": 32609,
-      "sogni_status": "idle between jobs; last minimax-h3-fl2va-fp8_i2v_turbo job finished 11:26 AM (4 min ago, took 118.3s) (Up 6 hours (healthy))",
+      "sogni_status": "idle between jobs; last minimax-h3-fl2va-fp8_i2v_balanced job finished 11:36 AM (3 min ago, took 33.4s) (Up 6 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "minimax-h3-fl2va-fp8_i2v_turbo",
+        "model": "minimax-h3-fl2va-fp8_i2v_balanced",
         "started": null,
         "elapsed": null,
-        "finished": "11:26 AM",
-        "duration": "118.3s"
+        "finished": "11:36 AM",
+        "duration": "33.4s"
       },
-      "disnet_status": "AVAILABLE",
-      "disnet_model": null
+      "disnet_status": "WORKING",
+      "disnet_model": "Qwen3 30B-A3B Instruct 2507"
     },
     {
       "rig": "adam5070",
@@ -52,18 +52,18 @@
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
       "gpu_pct": 0,
-      "power_w": 11.8,
-      "temp_c": 37.5,
-      "vram_used_mib": 9362,
+      "power_w": 11.7,
+      "temp_c": 41,
+      "vram_used_mib": 8456,
       "vram_total_mib": 16305,
-      "sogni_status": "idle between jobs; last dark_beast_krea2_fp8 job finished 11:24 AM (6 min ago, took 26.9s) (Up 7 hours (healthy))",
+      "sogni_status": "RUNNING dark_beast_z_image_turbo_v9_bf16, job A0BC6C9A\u2026 started 11:38 AM (2 min ago) (Up 7 hours (healthy))",
       "sogni_job": {
-        "state": "idle",
-        "model": "dark_beast_krea2_fp8",
-        "started": null,
-        "elapsed": null,
-        "finished": "11:24 AM",
-        "duration": "26.9s"
+        "state": "running",
+        "model": "dark_beast_z_image_turbo_v9_bf16",
+        "started": "11:38 AM",
+        "elapsed": "2 min ago",
+        "finished": null,
+        "duration": null
       },
       "disnet_status": "AVAILABLE",
       "disnet_model": null
@@ -73,19 +73,19 @@
       "node": "hekmyewh-deltek",
       "gpu": "RTX 3090",
       "sogni_nft": "467",
-      "gpu_pct": 17.2,
-      "power_w": 130.5,
-      "temp_c": 52.3,
-      "vram_used_mib": 12374,
+      "gpu_pct": 0,
+      "power_w": 23,
+      "temp_c": 42,
+      "vram_used_mib": 10814,
       "vram_total_mib": 24578,
-      "sogni_status": "RUNNING flux3_image_klein_sd_int8_convrot, job A422FED0\u2026 started 11:30 AM (just now) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last flux3_image_klein_sd_int8_convrot job finished 11:31 AM (9 min ago, took 13.7s) (Up 3 days (healthy))",
       "sogni_job": {
-        "state": "running",
+        "state": "idle",
         "model": "flux3_image_klein_sd_int8_convrot",
-        "started": "11:30 AM",
-        "elapsed": "just now",
-        "finished": null,
-        "duration": null
+        "started": null,
+        "elapsed": null,
+        "finished": "11:31 AM",
+        "duration": "13.7s"
       },
       "disnet_status": "AVAILABLE",
       "disnet_model": null
