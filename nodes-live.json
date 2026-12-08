@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-08T17:40:53Z",
-  "generated_at_toronto": "2026-12-08 12:40 EST",
+  "generated_at_utc": "2026-12-08T17:50:57Z",
+  "generated_at_toronto": "2026-12-08 12:50 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 0,
-      "power_w": 9.5,
-      "temp_c": 42,
-      "vram_used_mib": 19687,
+      "gpu_pct": 41.7,
+      "power_w": 234.6,
+      "temp_c": 50.2,
+      "vram_used_mib": 20801,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 12:40 PM (just now, took 10.6s) (Up About an hour (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 12:50 PM (just now, took 5.2s) (Up 2 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "krea2_identity_edit_sogni_v0_3_alpha",
+        "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "12:40 PM",
-        "duration": "10.6s"
+        "finished": "12:50 PM",
+        "duration": "5.2s"
       },
       "disnet_status": "AVAILABLE",
       "disnet_model": null
@@ -30,20 +30,20 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 0,
-      "power_w": 12.8,
-      "temp_c": 40,
-      "vram_used_mib": 15503,
+      "gpu_pct": 27.6,
+      "power_w": 105.9,
+      "temp_c": 47.6,
+      "vram_used_mib": 5719,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last moss_image_sft_dmd8_int8_convrot job finished 12:36 PM (4 min ago, took 3.0s) (Up 43 minutes (healthy))",
+      "sogni_status": "RUNNING wan_v2.2-14b-fp8_animate-replace_lightx2v, job 7FF78709\u2026 started 12:49 PM (1 min ago) (Up 53 minutes (healthy))",
       "sogni_job": {
-        "state": "idle",
-        "model": "moss_image_sft_dmd8_int8_convrot",
-        "started": null,
-        "elapsed": null,
-        "finished": "12:36 PM",
-        "duration": "3.0s"
+        "state": "running",
+        "model": "wan_v2.2-14b-fp8_animate-replace_lightx2v",
+        "started": "12:49 PM",
+        "elapsed": "1 min ago",
+        "finished": null,
+        "duration": null
       },
       "disnet_status": "STOPPING",
       "disnet_model": null
@@ -54,19 +54,19 @@
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
       "gpu_pct": 0,
-      "power_w": 11.8,
+      "power_w": 11.5,
       "temp_c": 38,
-      "vram_used_mib": 1474,
+      "vram_used_mib": 1482,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 12:33 PM (7 min ago, took 48.7s) (Up 8 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 12:41 PM (9 min ago, took 26.4s) (Up 8 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_sogni_v0_3_alpha",
         "started": null,
         "elapsed": null,
-        "finished": "12:33 PM",
-        "duration": "48.7s"
+        "finished": "12:41 PM",
+        "duration": "26.4s"
       },
       "disnet_status": "AVAILABLE",
       "disnet_model": null
@@ -78,18 +78,18 @@
       "sogni_nft": "467",
       "gpu_pct": 0,
       "power_w": 23,
-      "temp_c": 42,
-      "vram_used_mib": 15486,
+      "temp_c": 42.2,
+      "vram_used_mib": 16702,
       "vram_total_mib": 24578,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last moss_image_sft_dmd8_int8_convrot job finished 12:36 PM (4 min ago, took 5.7s) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last qwen_image_2512_fp8_lightning job finished 12:47 PM (3 min ago, took 52.0s) (Up 3 days (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "moss_image_sft_dmd8_int8_convrot",
+        "model": "qwen_image_2512_fp8_lightning",
         "started": null,
         "elapsed": null,
-        "finished": "12:36 PM",
-        "duration": "5.7s"
+        "finished": "12:47 PM",
+        "duration": "52.0s"
       },
       "disnet_status": "AVAILABLE",
       "disnet_model": null
