@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T18:20:53Z",
-  "generated_at_toronto": "2026-12-09 13:20 EST",
+  "generated_at_utc": "2026-12-09T18:30:53Z",
+  "generated_at_toronto": "2026-12-09 13:30 EST",
   "nodes": [
     {
       "rig": "x870",
@@ -8,19 +8,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "462",
       "gpu_pct": 0,
-      "power_w": 32.3,
-      "temp_c": 40.1,
+      "power_w": 9.3,
+      "temp_c": 39.7,
       "vram_used_mib": 9975,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last one_obsession_v22_fp16 job finished 1:20 PM (just now, took 3.9s) (Up 26 hours (healthy))",
+      "sogni_status": "RUNNING moss_image_sft_int8_convrot, job EA25BDCB\u2026 started 1:30 PM (just now) (Up 26 hours (healthy))",
       "sogni_job": {
-        "state": "idle",
-        "model": "one_obsession_v22_fp16",
-        "started": null,
-        "elapsed": null,
-        "finished": "1:20 PM",
-        "duration": "3.9s"
+        "state": "running",
+        "model": "moss_image_sft_int8_convrot",
+        "started": "1:30 PM",
+        "elapsed": "just now",
+        "finished": null,
+        "duration": null
       },
       "disnet_status": "BUSY",
       "disnet_model": null
@@ -31,19 +31,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "463",
       "gpu_pct": 0,
-      "power_w": 33.7,
-      "temp_c": 38.3,
+      "power_w": 12.2,
+      "temp_c": 36.5,
       "vram_used_mib": 7733,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last one_obsession_v22_fp16 job finished 1:20 PM (just now, took 4.4s) (Up About an hour (healthy))",
+      "sogni_status": "RUNNING moss_image_sft_int8_convrot, job EA25BDCB\u2026 started 1:30 PM (just now) (Up About an hour (healthy))",
       "sogni_job": {
-        "state": "idle",
-        "model": "one_obsession_v22_fp16",
-        "started": null,
-        "elapsed": null,
-        "finished": "1:20 PM",
-        "duration": "4.4s"
+        "state": "running",
+        "model": "moss_image_sft_int8_convrot",
+        "started": "1:30 PM",
+        "elapsed": "just now",
+        "finished": null,
+        "duration": null
       },
       "disnet_status": "STOPPING",
       "disnet_model": null
@@ -54,19 +54,19 @@
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
       "gpu_pct": 0,
-      "power_w": 27,
-      "temp_c": 39.1,
-      "vram_used_mib": 1053,
+      "power_w": 11.8,
+      "temp_c": 35,
+      "vram_used_mib": 9232,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last qwen3_tts_1.7b_custom_voice_bf16 job finished 1:19 PM (1 min ago, took 11.4s) (Up 33 hours (healthy))",
+      "sogni_status": "idle between jobs; last dark_beast_z_image_turbo_v9_bf16 job finished 1:28 PM (2 min ago, took 9.7s) (Up 33 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "qwen3_tts_1.7b_custom_voice_bf16",
+        "model": "dark_beast_z_image_turbo_v9_bf16",
         "started": null,
         "elapsed": null,
-        "finished": "1:19 PM",
-        "duration": "11.4s"
+        "finished": "1:28 PM",
+        "duration": "9.7s"
       },
       "disnet_status": "BUSY",
       "disnet_model": null
@@ -77,13 +77,20 @@
       "gpu": "RTX 3090",
       "sogni_nft": "467",
       "gpu_pct": 0,
-      "power_w": 23,
-      "temp_c": 42,
-      "vram_used_mib": 15232,
+      "power_w": 23.5,
+      "temp_c": 42.5,
+      "vram_used_mib": 13408,
       "vram_total_mib": 24578,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job cancelled 1:13 PM (7 min ago) (Up 4 days (healthy))",
-      "sogni_job": null,
+      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 1:27 PM (3 min ago, took 115.4s) (Up 4 days (healthy))",
+      "sogni_job": {
+        "state": "idle",
+        "model": "krea2_identity_edit_sogni_v0_3_alpha",
+        "started": null,
+        "elapsed": null,
+        "finished": "1:27 PM",
+        "duration": "115.4s"
+      },
       "disnet_status": "BUSY",
       "disnet_model": null
     }
