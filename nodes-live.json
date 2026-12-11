@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T11:40:53Z",
-  "generated_at_toronto": "2026-12-11 06:40 EST",
+  "generated_at_utc": "2026-12-11T11:50:52Z",
+  "generated_at_toronto": "2026-12-11 06:50 EST",
   "nodes": [
     {
       "rig": "x870",
@@ -8,12 +8,12 @@
       "gpu": "RTX 5090",
       "sogni_nft": "462",
       "gpu_pct": 0,
-      "power_w": 10.7,
+      "power_w": 11,
       "temp_c": 46,
       "vram_used_mib": 28971,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:20 AM (20 min ago, took 2.0s) (Up 2 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:20 AM (30 min ago, took 2.0s) (Up 2 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
@@ -36,7 +36,7 @@
       "vram_used_mib": 20126,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:22 AM (18 min ago, took 2.2s) (Up 21 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:22 AM (28 min ago, took 2.2s) (Up 21 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
@@ -54,12 +54,12 @@
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
       "gpu_pct": 0,
-      "power_w": 11.2,
+      "power_w": 11.5,
       "temp_c": 40,
       "vram_used_mib": 12676,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:21 AM (19 min ago, took 3.5s) (Up 5 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:21 AM (29 min ago, took 3.5s) (Up 5 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
@@ -78,11 +78,11 @@
       "sogni_nft": "467",
       "gpu_pct": 0,
       "power_w": 23,
-      "temp_c": 42,
+      "temp_c": 41,
       "vram_used_mib": 11620,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last wan_v2.2-14b-fp8_i2v_lightx2v job finished 6:30 AM (9 min ago, took 406.5s) (Up 35 hours (healthy))",
+      "sogni_status": "idle between jobs; last wan_v2.2-14b-fp8_i2v_lightx2v job finished 6:30 AM (19 min ago, took 406.5s) (Up 35 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "wan_v2.2-14b-fp8_i2v_lightx2v",
