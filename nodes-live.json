@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-12T20:50:54Z",
-  "generated_at_toronto": "2026-12-12 15:50 EST",
+  "generated_at_utc": "2026-12-12T21:00:57Z",
+  "generated_at_toronto": "2026-12-12 16:00 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 50,
-      "power_w": 245.8,
-      "temp_c": 54.3,
-      "vram_used_mib": 24556,
+      "gpu_pct": 61.7,
+      "power_w": 284.3,
+      "temp_c": 55.2,
+      "vram_used_mib": 26250,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "RUNNING krea2_identity_edit_v1_2, job 272F00ED\u2026 started 3:50 PM (just now) (Up 7 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 3:59 PM (just now, took 35.7s) (Up 8 hours (healthy))",
       "sogni_job": {
-        "state": "running",
+        "state": "idle",
         "model": "krea2_identity_edit_v1_2",
-        "started": "3:50 PM",
-        "elapsed": "just now",
-        "finished": null,
-        "duration": null
+        "started": null,
+        "elapsed": null,
+        "finished": "3:59 PM",
+        "duration": "35.7s"
       },
       "disnet_status": "BUSY",
       "disnet_model": null
@@ -30,20 +30,20 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 33.1,
-      "power_w": 212.3,
-      "temp_c": 49.2,
-      "vram_used_mib": 27686,
+      "gpu_pct": 0,
+      "power_w": 26.7,
+      "temp_c": 37.0,
+      "vram_used_mib": 26461,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:50 PM (just now, took 9.7s) (Up 2 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:58 PM (2 min ago, took 7.7s) (Up 2 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "3:50 PM",
-        "duration": "9.7s"
+        "finished": "3:58 PM",
+        "duration": "7.7s"
       },
       "disnet_status": "WORKING",
       "disnet_model": "Gemma 4 31B"
@@ -53,20 +53,20 @@
       "node": "drewwegh-domster",
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
-      "gpu_pct": 98.3,
-      "power_w": 297.1,
-      "temp_c": 71.9,
-      "vram_used_mib": 4893,
+      "gpu_pct": 99.8,
+      "power_w": 296.8,
+      "temp_c": 72.2,
+      "vram_used_mib": 9309,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:38 PM (12 min ago, took 185.7s) (Up 38 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:56 PM (4 min ago, took 29.2s) (Up 39 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "3:38 PM",
-        "duration": "185.7s"
+        "finished": "3:56 PM",
+        "duration": "29.2s"
       },
       "disnet_status": "WORKING",
       "disnet_model": "unknown"
@@ -79,17 +79,17 @@
       "gpu_pct": 0,
       "power_w": 23,
       "temp_c": 42,
-      "vram_used_mib": 17296,
+      "vram_used_mib": 17328,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:43 PM (7 min ago, took 25.5s) (Up 3 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 3:56 PM (4 min ago, took 20.9s) (Up 3 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "3:43 PM",
-        "duration": "25.5s"
+        "finished": "3:56 PM",
+        "duration": "20.9s"
       },
       "disnet_status": "BUSY",
       "disnet_model": null
