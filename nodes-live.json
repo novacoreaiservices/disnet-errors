@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T19:31:02Z",
-  "generated_at_toronto": "2026-12-12 14:31 EST",
+  "generated_at_utc": "2026-12-12T19:40:54Z",
+  "generated_at_toronto": "2026-12-12 14:40 EST",
   "nodes": [
     {
       "rig": "x870",
@@ -9,18 +9,18 @@
       "sogni_nft": "462",
       "gpu_pct": 0,
       "power_w": 10,
-      "temp_c": 41,
+      "temp_c": 43,
       "vram_used_mib": 15621,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:30 PM (just now, took 19.4s) (Up 6 hours (healthy))",
+      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:33 PM (7 min ago, took 19.5s) (Up 6 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "chroma-v48-detail-svd_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "2:30 PM",
-        "duration": "19.4s"
+        "finished": "2:33 PM",
+        "duration": "19.5s"
       },
       "disnet_status": "WORKING",
       "disnet_model": "Qwen3 30B-A3B Instruct 2507"
@@ -31,19 +31,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "463",
       "gpu_pct": 0,
-      "power_w": 26.2,
-      "temp_c": 41.0,
+      "power_w": 28.8,
+      "temp_c": 45,
       "vram_used_mib": 14876,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:30 PM (just now, took 19.8s) (Up 2 days (healthy))",
+      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:33 PM (7 min ago, took 20.0s) (Up 2 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "chroma-v48-detail-svd_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "2:30 PM",
-        "duration": "19.8s"
+        "finished": "2:33 PM",
+        "duration": "20.0s"
       },
       "disnet_status": "BUSY",
       "disnet_model": null
@@ -53,20 +53,20 @@
       "node": "drewwegh-domster",
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
-      "gpu_pct": 15,
-      "power_w": 63.8,
-      "temp_c": 44.9,
-      "vram_used_mib": 9918,
+      "gpu_pct": 0,
+      "power_w": 12,
+      "temp_c": 37.3,
+      "vram_used_mib": 9414,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 2:29 PM (1 min ago, took 22.5s) (Up 37 hours (healthy))",
+      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:35 PM (5 min ago, took 154.3s) (Up 37 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "krea2_turbo_fp8_scaled",
+        "model": "chroma-v48-detail-svd_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "2:29 PM",
-        "duration": "22.5s"
+        "finished": "2:35 PM",
+        "duration": "154.3s"
       },
       "disnet_status": "BUSY",
       "disnet_model": null
@@ -76,20 +76,20 @@
       "node": "hekmyewh-deltek",
       "gpu": "RTX 3090",
       "sogni_nft": "467",
-      "gpu_pct": 52.7,
-      "power_w": 200.2,
-      "temp_c": 66.0,
-      "vram_used_mib": 17680,
+      "gpu_pct": 0,
+      "power_w": 23.3,
+      "temp_c": 43,
+      "vram_used_mib": 15701,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "RUNNING chroma-v48-detail-svd_fp8, job 894531AE\u2026 started 2:30 PM (just now) (Up About an hour (healthy))",
+      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 2:33 PM (7 min ago, took 71.8s) (Up About an hour (healthy))",
       "sogni_job": {
-        "state": "running",
+        "state": "idle",
         "model": "chroma-v48-detail-svd_fp8",
-        "started": "2:30 PM",
-        "elapsed": "just now",
-        "finished": null,
-        "duration": null
+        "started": null,
+        "elapsed": null,
+        "finished": "2:33 PM",
+        "duration": "71.8s"
       },
       "disnet_status": "WORKING",
       "disnet_model": "Qwen3 30B-A3B Instruct 2507"
