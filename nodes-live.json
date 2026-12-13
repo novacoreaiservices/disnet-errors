@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-13T22:30:56Z",
-  "generated_at_toronto": "2026-12-13 17:30 EST",
+  "generated_at_utc": "2026-12-13T22:40:52Z",
+  "generated_at_toronto": "2026-12-13 17:40 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 28.1,
-      "power_w": 135.3,
-      "temp_c": 46.5,
-      "vram_used_mib": 27402,
+      "gpu_pct": 0,
+      "power_w": 9.7,
+      "temp_c": 42.1,
+      "vram_used_mib": 21077,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last dark_beast_krea2_fp8 job finished 5:29 PM (just now, took 5.9s) (Up 33 hours (healthy))",
+      "sogni_status": "idle between jobs; last dark_beast_krea2_fp8 job finished 5:40 PM (just now, took 22.9s) (Up 33 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "dark_beast_krea2_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "5:29 PM",
-        "duration": "5.9s"
+        "finished": "5:40 PM",
+        "duration": "22.9s"
       },
       "disnet_status": "WORKING",
       "disnet_model": "Gemma 4 31B"
@@ -30,37 +30,44 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 30,
-      "power_w": 217.3,
-      "temp_c": 61.6,
-      "vram_used_mib": 21671,
+      "gpu_pct": 16.7,
+      "power_w": 131.2,
+      "temp_c": 44.5,
+      "vram_used_mib": 23879,
       "vram_total_mib": 32608,
       "metrics_source": "netdata",
-      "sogni_status": "RUNNING krea2_turbo_fp8_scaled, job 27100F74\u2026 started 5:30 PM (just now) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 5:38 PM (2 min ago, took 7.9s) (Up 3 days (healthy))",
       "sogni_job": {
-        "state": "running",
+        "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
-        "started": "5:30 PM",
-        "elapsed": "just now",
-        "finished": null,
-        "duration": null
+        "started": null,
+        "elapsed": null,
+        "finished": "5:38 PM",
+        "duration": "7.9s"
       },
-      "disnet_status": "BUSY",
-      "disnet_model": null
+      "disnet_status": "WORKING",
+      "disnet_model": "unknown"
     },
     {
       "rig": "adam5070",
       "node": "drewwegh-domster",
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
-      "gpu_pct": 44.9,
-      "power_w": 97.2,
-      "temp_c": 47.3,
-      "vram_used_mib": 3474,
+      "gpu_pct": 14.8,
+      "power_w": 37.1,
+      "temp_c": 44.4,
+      "vram_used_mib": 3280,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job cancelled 5:27 PM (3 min ago) (Up 42 minutes (healthy))",
-      "sogni_job": null,
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 5:38 PM (2 min ago, took 31.9s) (Up 51 minutes (healthy))",
+      "sogni_job": {
+        "state": "idle",
+        "model": "krea2_turbo_fp8_scaled",
+        "started": null,
+        "elapsed": null,
+        "finished": "5:38 PM",
+        "duration": "31.9s"
+      },
       "disnet_status": "WORKING",
       "disnet_model": "unknown"
     },
@@ -69,23 +76,23 @@
       "node": "hekmyewh-deltek",
       "gpu": "RTX 3090",
       "sogni_nft": "467",
-      "gpu_pct": 94.6,
-      "power_w": 349.2,
-      "temp_c": 79.9,
-      "vram_used_mib": 15073,
+      "gpu_pct": 98.0,
+      "power_w": 355.3,
+      "temp_c": 80.4,
+      "vram_used_mib": 17304,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last wan_v2.2-14b-fp8_i2v_lightx2v job finished 5:22 PM (7 min ago, took 167.9s) (Up 28 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 5:39 PM (1 min ago, took 73.1s) (Up 28 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "wan_v2.2-14b-fp8_i2v_lightx2v",
+        "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "5:22 PM",
-        "duration": "167.9s"
+        "finished": "5:39 PM",
+        "duration": "73.1s"
       },
-      "disnet_status": "BUSY",
-      "disnet_model": null
+      "disnet_status": "WORKING",
+      "disnet_model": "unknown"
     }
   ]
 }
