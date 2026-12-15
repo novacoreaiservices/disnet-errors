@@ -1205,3 +1205,7 @@ checked_utc,checked_toronto,node,rig,status,run_id,started_utc,gpu_pct,model
 2026-12-15 00:38,2026-12-14 19:38,hedmehg-megsegh,x870,WORKING,01a27721-0a01-4e7f-a6e5-d4d1ea87e60a,2026-12-15 00:36:23,0,unknown
 2026-12-15 00:38,2026-12-14 19:38,drewwegh-domster,adam5070,WORKING,01a27723-aed7-457b-a732-8e7d9ce0a436,2026-12-15 00:39:16,0,unknown
 2026-12-15 00:38,2026-12-14 19:38,hekmyewh-deltek,novacore-3090-2,BUSY,01a276d7-1098-4d1c-9cc3-35f067f07d87,2026-12-14 23:15:35,0,none
+2026-12-15 01:38,2026-12-14 20:38,ghelmen-sakpel,x570,BUSY,01a2771c-d28e-4453-b25d-35fb498d9396,2026-12-15 00:31:47,0,none
+2026-12-15 01:38,2026-12-14 20:38,hedmehg-megsegh,x870,BUSY,01a27730-f81e-4a5c-9dff-e2b15ecaddeb,2026-12-15 00:53:47,0,none
+2026-12-15 01:38,2026-12-14 20:38,drewwegh-domster,adam5070,BUSY,01a2774d-05e8-4878-8d96-43d0223e7ebc,2026-12-15 01:24:26,0,none
+2026-12-15 01:38,2026-12-14 20:38,hekmyewh-deltek,novacore-3090-2,BUSY,01a276d7-1098-4d1c-9cc3-35f067f07d87,2026-12-14 23:15:35,0,none
