@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T06:51:08Z",
-  "generated_at_toronto": "2026-12-23 01:51 EST",
+  "generated_at_utc": "2026-12-23T07:00:56Z",
+  "generated_at_toronto": "2026-12-23 02:00 EST",
   "nodes": [
     {
       "rig": "x870",
@@ -8,19 +8,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "462",
       "gpu_pct": 0,
-      "power_w": 9,
-      "temp_c": 40.7,
+      "power_w": 8.9,
+      "temp_c": 41,
       "vram_used_mib": 15124,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last moss_image_sft_int8_convrot job finished 1:48 AM (2 min ago, took 27.3s) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last moss_image_sft_int8_convrot job finished 1:57 AM (3 min ago, took 20.1s) (Up 3 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "moss_image_sft_int8_convrot",
         "started": null,
         "elapsed": null,
-        "finished": "1:48 AM",
-        "duration": "27.3s"
+        "finished": "1:57 AM",
+        "duration": "20.1s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -30,20 +30,20 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 0,
-      "power_w": 24.4,
-      "temp_c": 41,
-      "vram_used_mib": 15576,
+      "gpu_pct": 66.7,
+      "power_w": 339.8,
+      "temp_c": 56.4,
+      "vram_used_mib": 27537,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last moss_image_sft_dmd8_int8_convrot job finished 1:51 AM (just now, took 4.0s) (Up 36 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 2:00 AM (just now, took 47.4s) (Up 36 hours (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "moss_image_sft_dmd8_int8_convrot",
+        "model": "krea2_identity_edit_v2",
         "started": null,
         "elapsed": null,
-        "finished": "1:51 AM",
-        "duration": "4.0s"
+        "finished": "2:00 AM",
+        "duration": "47.4s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -55,11 +55,11 @@
       "sogni_nft": "478",
       "gpu_pct": 0,
       "power_w": 12,
-      "temp_c": 39,
+      "temp_c": 40,
       "vram_used_mib": 9306,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 1:35 AM (16 min ago, took 9.3s) (Up 35 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 1:35 AM (25 min ago, took 9.3s) (Up 35 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
@@ -77,12 +77,12 @@
       "gpu": "RTX 3090",
       "sogni_nft": "467",
       "gpu_pct": 0,
-      "power_w": 24,
-      "temp_c": 42,
+      "power_w": 23.9,
+      "temp_c": 40,
       "vram_used_mib": 16870,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:42 AM (8 min ago, took 56.2s) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:42 AM (18 min ago, took 56.2s) (Up 3 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v1_2",
