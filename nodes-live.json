@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-24T06:51:00Z",
-  "generated_at_toronto": "2026-12-24 01:51 EST",
+  "generated_at_utc": "2026-12-24T07:01:01Z",
+  "generated_at_toronto": "2026-12-24 02:01 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 11.7,
-      "power_w": 42.8,
-      "temp_c": 43.1,
-      "vram_used_mib": 19600,
+      "gpu_pct": 16.5,
+      "power_w": 88.3,
+      "temp_c": 42.5,
+      "vram_used_mib": 19951,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 1:50 AM (just now, took 6.6s) (Up 4 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 2:00 AM (just now, took 4.6s) (Up 4 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "1:50 AM",
-        "duration": "6.6s"
+        "finished": "2:00 AM",
+        "duration": "4.6s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -30,20 +30,20 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 0,
-      "power_w": 27.2,
-      "temp_c": 44,
-      "vram_used_mib": 5450,
+      "gpu_pct": 26.7,
+      "power_w": 141.2,
+      "temp_c": 50.2,
+      "vram_used_mib": 15223,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last minimax-h3-prism-int8_r2v job finished 1:39 AM (11 min ago, took 668.6s) (Up 2 days (healthy))",
+      "sogni_status": "idle between jobs; last minimax-h3-prism-int8_r2v job finished 1:59 AM (1 min ago, took 19.9s) (Up 2 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "minimax-h3-prism-int8_r2v",
         "started": null,
         "elapsed": null,
-        "finished": "1:39 AM",
-        "duration": "668.6s"
+        "finished": "1:59 AM",
+        "duration": "19.9s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -55,18 +55,18 @@
       "sogni_nft": "478",
       "gpu_pct": 0,
       "power_w": 12,
-      "temp_c": 38,
-      "vram_used_mib": 9348,
+      "temp_c": 39.3,
+      "vram_used_mib": 1552,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 1:39 AM (11 min ago, took 13.4s) (Up 6 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 1:58 AM (2 min ago, took 17.6s) (Up 6 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "1:39 AM",
-        "duration": "13.4s"
+        "finished": "1:58 AM",
+        "duration": "17.6s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -76,20 +76,20 @@
       "node": "hekmyewh-deltek",
       "gpu": "RTX 3090",
       "sogni_nft": "467",
-      "gpu_pct": 52.5,
-      "power_w": 245.5,
-      "temp_c": 65.5,
-      "vram_used_mib": 19592,
+      "gpu_pct": 0,
+      "power_w": 23.8,
+      "temp_c": 42,
+      "vram_used_mib": 16136,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 1:49 AM (1 min ago, took 58.8s) (Up 4 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 1:54 AM (6 min ago, took 58.2s) (Up 4 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v2",
         "started": null,
         "elapsed": null,
-        "finished": "1:49 AM",
-        "duration": "58.8s"
+        "finished": "1:54 AM",
+        "duration": "58.2s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
