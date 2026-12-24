@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-24T23:31:21Z",
-  "generated_at_toronto": "2026-12-24 18:31 EST",
+  "generated_at_utc": "2026-12-24T23:41:27Z",
+  "generated_at_toronto": "2026-12-24 18:41 EST",
   "nodes": [
     {
       "rig": "x870",
       "node": "hedmehg-megsegh",
       "gpu": "RTX 5090",
       "sogni_nft": "462",
-      "gpu_pct": 0.2,
-      "power_w": 31.8,
-      "temp_c": 43.3,
-      "vram_used_mib": 2085,
+      "gpu_pct": 42.5,
+      "power_w": 130.8,
+      "temp_c": 48.5,
+      "vram_used_mib": 12494,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last qwen3_tts_1.7b_voice_clone_bf16 job finished 6:29 PM (1 min ago, took 21.1s) (Up 5 days (healthy))",
+      "sogni_status": "idle between jobs; last qwen_image_edit_2511_fp8 job finished 6:41 PM (just now, took 43.0s) (Up 5 days (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "qwen3_tts_1.7b_voice_clone_bf16",
+        "model": "qwen_image_edit_2511_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "6:29 PM",
-        "duration": "21.1s"
+        "finished": "6:41 PM",
+        "duration": "43.0s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -31,19 +31,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "463",
       "gpu_pct": 0,
-      "power_w": 25.7,
-      "temp_c": 41,
+      "power_w": 26.8,
+      "temp_c": 41.9,
       "vram_used_mib": 17046,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 6:26 PM (4 min ago, took 43.2s) (Up 3 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 6:41 PM (just now, took 50.3s) (Up 3 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v2",
         "started": null,
         "elapsed": null,
-        "finished": "6:26 PM",
-        "duration": "43.2s"
+        "finished": "6:41 PM",
+        "duration": "50.3s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -54,19 +54,19 @@
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
       "gpu_pct": 0,
-      "power_w": 11,
-      "temp_c": 38,
-      "vram_used_mib": 8726,
+      "power_w": 11.2,
+      "temp_c": 39,
+      "vram_used_mib": 12708,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 6:05 PM (25 min ago, took 52.3s) (Up 42 minutes (healthy))",
+      "sogni_status": "idle between jobs; last krea2_turbo_fp8_scaled job finished 6:36 PM (5 min ago, took 8.0s) (Up 52 minutes (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "krea2_identity_edit_sogni_v0_3_alpha",
+        "model": "krea2_turbo_fp8_scaled",
         "started": null,
         "elapsed": null,
-        "finished": "6:05 PM",
-        "duration": "52.3s"
+        "finished": "6:36 PM",
+        "duration": "8.0s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -78,18 +78,18 @@
       "sogni_nft": "467",
       "gpu_pct": 0,
       "power_w": 24,
-      "temp_c": 42,
-      "vram_used_mib": 13246,
+      "temp_c": 41.7,
+      "vram_used_mib": 13278,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 6:26 PM (4 min ago, took 99.5s) (Up 5 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v2 job finished 6:37 PM (4 min ago, took 65.7s) (Up 5 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v2",
         "started": null,
         "elapsed": null,
-        "finished": "6:26 PM",
-        "duration": "99.5s"
+        "finished": "6:37 PM",
+        "duration": "65.7s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
