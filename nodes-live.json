@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T06:30:56Z",
-  "generated_at_toronto": "2026-12-28 01:30 EST",
+  "generated_at_utc": "2026-12-28T06:41:27Z",
+  "generated_at_toronto": "2026-12-28 01:41 EST",
   "nodes": [
     {
       "rig": "x870",
@@ -8,19 +8,19 @@
       "gpu": "RTX 5090",
       "sogni_nft": "462",
       "gpu_pct": 0,
-      "power_w": 9,
-      "temp_c": 41,
-      "vram_used_mib": 20226,
+      "power_w": 16.5,
+      "temp_c": 42.2,
+      "vram_used_mib": 15694,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_sogni_v0_3_alpha job finished 1:28 AM (2 min ago, took 15.9s) (Up 8 days (healthy))",
+      "sogni_status": "idle between jobs; last chroma-v48-detail-svd_fp8 job finished 1:36 AM (5 min ago, took 23.5s) (Up 8 days (healthy))",
       "sogni_job": {
         "state": "idle",
-        "model": "krea2_identity_edit_sogni_v0_3_alpha",
+        "model": "chroma-v48-detail-svd_fp8",
         "started": null,
         "elapsed": null,
-        "finished": "1:28 AM",
-        "duration": "15.9s"
+        "finished": "1:36 AM",
+        "duration": "23.5s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -30,20 +30,20 @@
       "node": "ghelmen-sakpel",
       "gpu": "RTX 5090",
       "sogni_nft": "463",
-      "gpu_pct": 27.7,
-      "power_w": 155.8,
-      "temp_c": 50.1,
-      "vram_used_mib": 21020,
+      "gpu_pct": 0,
+      "power_w": 26.2,
+      "temp_c": 41,
+      "vram_used_mib": 20136,
       "vram_total_mib": 32609,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:29 AM (1 min ago, took 20.7s) (Up 14 hours (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:32 AM (8 min ago, took 15.5s) (Up 14 hours (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v1_2",
         "started": null,
         "elapsed": null,
-        "finished": "1:29 AM",
-        "duration": "20.7s"
+        "finished": "1:32 AM",
+        "duration": "15.5s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -53,20 +53,20 @@
       "node": "drewwegh-domster",
       "gpu": "RTX 5070 Ti",
       "sogni_nft": "478",
-      "gpu_pct": 0,
-      "power_w": 11.2,
-      "temp_c": 38,
-      "vram_used_mib": 7482,
+      "gpu_pct": 0.2,
+      "power_w": 21.8,
+      "temp_c": 39.4,
+      "vram_used_mib": 882,
       "vram_total_mib": 16305,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last one_obsession_v22_fp16 job finished 1:12 AM (18 min ago, took 35.4s) (Up 54 minutes (healthy))",
+      "sogni_status": "RUNNING dark_beast_krea2_fp8, job D94967B7\u2026 started 1:40 AM (1 min ago) (Up About an hour (healthy))",
       "sogni_job": {
-        "state": "idle",
-        "model": "one_obsession_v22_fp16",
-        "started": null,
-        "elapsed": null,
-        "finished": "1:12 AM",
-        "duration": "35.4s"
+        "state": "running",
+        "model": "dark_beast_krea2_fp8",
+        "started": "1:40 AM",
+        "elapsed": "1 min ago",
+        "finished": null,
+        "duration": null
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
@@ -76,20 +76,20 @@
       "node": "hekmyewh-deltek",
       "gpu": "RTX 3090",
       "sogni_nft": "467",
-      "gpu_pct": 58.5,
-      "power_w": 225.5,
-      "temp_c": 57.1,
-      "vram_used_mib": 18481,
+      "gpu_pct": 0,
+      "power_w": 23.7,
+      "temp_c": 41.5,
+      "vram_used_mib": 13324,
       "vram_total_mib": 24577,
       "metrics_source": "netdata",
-      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:30 AM (just now, took 60.1s) (Up 8 days (healthy))",
+      "sogni_status": "idle between jobs; last krea2_identity_edit_v1_2 job finished 1:33 AM (7 min ago, took 53.6s) (Up 8 days (healthy))",
       "sogni_job": {
         "state": "idle",
         "model": "krea2_identity_edit_v1_2",
         "started": null,
         "elapsed": null,
-        "finished": "1:30 AM",
-        "duration": "60.1s"
+        "finished": "1:33 AM",
+        "duration": "53.6s"
       },
       "disnet_status": "OFFLINE",
       "disnet_model": null
